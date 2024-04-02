@@ -1,0 +1,26 @@
+.container {
+    margin-top: 50px;
+}
+
+.description {
+    background-color: #f2f2f2; /* Couleur de fond gris pâle */
+    border-radius: 10px; /* Bords arrondis */
+    padding: 10px; /* Espacement intérieur */
+    border: 1px solid #ddd; /* Bordure grise */
+    color: black;
+}
+
+.carousel-control-prev, .carousel-control-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+.carousel-control-prev {
+    left: 0;
+}
+
+.carousel-control-next {
+    right: 0;
+}
